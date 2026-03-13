@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+body {
+  background-color: hsl(240, 67%, 8%);
+  height: 100vh;
+  padding-bottom: 20px;
+  overflow: hidden;
+}
+
+* {
+  transition: all 0.3s;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@font-face {
+  font-family: Antonio-Bold;
+  src: url("./fonts/Antonio-Bold.ttf");
+}
+
+@font-face {
+  font-family: Antonio-ExtraLight;
+  src: url("./fonts/Antonio-ExtraLight.ttf");
+}
+
+@font-face {
+  font-family: Antonio-Light;
+  src: url("./fonts/Antonio-Light.ttf");
+}
+
+@font-face {
+  font-family: Antonio-Medium;
+  src: url("./fonts/Antonio-Medium.ttf");
+}
+
+@font-face {
+  font-family: Antonio-Regular;
+  src: url("./fonts/Antonio-Regular.ttf");
+}
+
+@font-face {
+  font-family: Antonio-SemiBold;
+  src: url("./fonts/Antonio-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: Antonio-Thin;
+  src: url("./fonts/Antonio-Thin.ttf");
+}
+
+@font-face {
+  font-family: LeagueSpartan-Bold;
+  src: url("./fonts/LeagueSpartan-Bold.ttf");
+}
+
+@font-face {
+  font-family: LeagueSpartan-ExtraLight;
+  src: url("./fonts/LeagueSpartan-ExtraLight.ttf");
+}
+
+@font-face {
+  font-family: LeagueSpartan-Light;
+  src: url("./fonts/LeagueSpartan-Light.ttf");
+}
+
+@font-face {
+  font-family: LeagueSpartan-Medium;
+  src: url("./fonts/LeagueSpartan-Medium.ttf");
+}
+
+@font-face {
+  font-family: LeagueSpartan-Regular;
+  src: url("./fonts/LeagueSpartan-Regular.ttf");
+}
+
+@font-face {
+  font-family: LeagueSpartan-SemiBold;
+  src: url("./fonts/LeagueSpartan-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: LeagueSpartan-Thin;
+  src: url("./fonts/LeagueSpartan-Thin.ttf");
+}
